@@ -1,0 +1,29 @@
+[
+  {
+    "run": 1,
+    "start": "2026-12-06T23:38:31.610",
+    "duration_s": 1.329,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 2,
+    "start": "2026-12-06T23:38:44.176",
+    "duration_s": 1.285,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 3,
+    "start": "2026-12-06T23:38:51.846",
+    "duration_s": 1.398,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  }
+]
