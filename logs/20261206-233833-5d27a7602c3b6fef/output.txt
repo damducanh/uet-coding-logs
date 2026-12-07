@@ -7,3 +7,6 @@ Python execution successful!
 === #3 ===
 Test calculation: 10 + 20 = 30
 Python execution successful!
+=== #4 ===
+Test calculation: 10 + 20 = 30
+Python execution successful!
